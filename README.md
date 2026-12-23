@@ -1,0 +1,2 @@
+# The idea
+The plan is to build a fully 3d printed protogen mask with two led matrix for the eyes. The eyes animations will be controlled through a glove where one finger has a gnd and the rest different connections that will be controlled through a esp32 and, through wifi, it connects to the controller of the eyes. 
