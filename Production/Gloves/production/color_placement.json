@@ -1,0 +1,19 @@
+{
+  "board_mm": [
+    60.5,
+    31.25
+  ],
+  "origin_mm": [
+    129.5,
+    84.0
+  ],
+  "frame": "mm, origine coin haut-gauche du contour, Y vers le bas ; dessous vu de dessous",
+  "bottom": {
+    "image": "C:\\Users\\ague_\\Downloads\\Vint.png",
+    "cx": 30.89596830120456,
+    "cy": 14.204351546499183,
+    "w": 56.12051018819157,
+    "h": 34.01809443547332,
+    "rot": 270
+  }
+}
