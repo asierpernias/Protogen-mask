@@ -7,19 +7,34 @@
       "name": "gerbers",
       "ok": true,
       "files": [
+        "glove_1-B_Adhesive.gba",
+        "glove_1-B_Courtyard.gbr",
         "glove_1-B_Cu.gbl",
+        "glove_1-B_Fab.gbr",
         "glove_1-B_Mask.gbs",
         "glove_1-B_Paste.gbp",
         "glove_1-B_Silkscreen.gbo",
         "glove_1-Edge_Cuts.gm1",
+        "glove_1-F_Adhesive.gta",
+        "glove_1-F_Courtyard.gbr",
         "glove_1-F_Cu.gtl",
+        "glove_1-F_Fab.gbr",
         "glove_1-F_Mask.gts",
         "glove_1-F_Paste.gtp",
         "glove_1-F_Silkscreen.gto",
+        "glove_1-Margin.gbr",
         "glove_1-NPTH-drl_map.gbr",
         "glove_1-NPTH.drl",
         "glove_1-PTH-drl_map.gbr",
-        "glove_1-PTH.drl"
+        "glove_1-PTH.drl",
+        "glove_1-User_1.gbr",
+        "glove_1-User_2.gbr",
+        "glove_1-User_3.gbr",
+        "glove_1-User_4.gbr",
+        "glove_1-User_Comments.gbr",
+        "glove_1-User_Drawings.gbr",
+        "glove_1-User_Eco1.gbr",
+        "glove_1-User_Eco2.gbr"
       ]
     },
     {
@@ -28,13 +43,13 @@
       "image": "C:\\Users\\ague_\\Downloads\\Vint.png",
       "placement_mm": {
         "image": "C:\\Users\\ague_\\Downloads\\Vint.png",
-        "cx": 30.89596830120456,
-        "cy": 14.204351546499183,
-        "w": 56.12051018819157,
-        "h": 34.01809443547332,
-        "rot": 270
+        "cx": 48.17067726497443,
+        "cy": 26.049776121054133,
+        "w": 31.82348043297253,
+        "h": 52.49999999999999,
+        "rot": 0
       },
-      "source_dpi": 543.6,
+      "source_dpi": 581.1,
       "silk": null,
       "silk_shapes": 0,
       "offset_mm": [
@@ -45,7 +60,7 @@
       "composite": "C:\\Users\\ague_\\Desktop\\programacion\\Protogen\\KICAD\\glove_1\\production\\color_bottom_composite.png",
       "pixels": [
         2858,
-        1476
+        2362
       ]
     },
     {
@@ -67,22 +82,37 @@
         "Gerber_TopSolderMaskLayer.GTS"
       ],
       "dropped": [
+        "glove_1-B_Adhesive.gba",
+        "glove_1-B_Courtyard.gbr",
+        "glove_1-B_Fab.gbr",
+        "glove_1-F_Adhesive.gta",
+        "glove_1-F_Courtyard.gbr",
+        "glove_1-F_Fab.gbr",
+        "glove_1-Margin.gbr",
         "glove_1-NPTH-drl_map.gbr",
-        "glove_1-PTH-drl_map.gbr"
+        "glove_1-PTH-drl_map.gbr",
+        "glove_1-User_1.gbr",
+        "glove_1-User_2.gbr",
+        "glove_1-User_3.gbr",
+        "glove_1-User_4.gbr",
+        "glove_1-User_Comments.gbr",
+        "glove_1-User_Drawings.gbr",
+        "glove_1-User_Eco1.gbr",
+        "glove_1-User_Eco2.gbr"
       ]
     },
     {
       "name": "outline_bounds",
       "ok": true,
       "bounds_mm": [
-        129.5,
-        -115.25,
-        190.0,
+        129.4,
+        -134.0,
+        189.9,
         -84.0
       ],
       "size_mm": [
         60.5,
-        31.25
+        50.0
       ]
     },
     {
@@ -90,9 +120,9 @@
       "ok": true,
       "delta_mm": 0.025,
       "board_bounds_mm": [
-        129.475,
-        -115.275,
-        190.025,
+        129.375,
+        -134.025,
+        189.925,
         -83.975
       ]
     },
@@ -103,27 +133,27 @@
       "format": "png",
       "pixels": [
         2858,
-        1476
+        2362
       ],
-      "dpi": 1199.7,
-      "bytes": 1454653
+      "dpi": 1199.9,
+      "bytes": 1331466
     },
     {
       "name": "mask_bottom",
       "ok": true,
-      "openings": 12,
+      "openings": 50,
       "mode": "exact"
     },
     {
       "name": "svg_bottom",
       "ok": true,
-      "bytes": 1949513,
+      "bytes": 1794787,
       "gerber_delta_mm": 0.0
     },
     {
       "name": "encrypt_bottom",
       "ok": true,
-      "bytes": 1950041,
+      "bytes": 1795315,
       "backend": "openssl"
     },
     {
@@ -189,7 +219,7 @@
           "code": "P_COLOR_BOTTOM",
           "ok": true,
           "level": "error",
-          "message": "Fabrication_ColorfulBottomSilkscreen.FCBS présent (1950041 octets)"
+          "message": "Fabrication_ColorfulBottomSilkscreen.FCBS présent (1795315 octets)"
         },
         {
           "code": "P_FCBO",
@@ -213,7 +243,7 @@
           "code": "P_ZIP_SIZE",
           "ok": true,
           "level": "warning",
-          "message": "ZIP de 2.0 Mo"
+          "message": "ZIP de 1.8 Mo"
         }
       ]
     },
@@ -228,5 +258,5 @@
   ],
   "errors": [],
   "warnings": [],
-  "duration_s": 8.38
+  "duration_s": 7.089
 }
