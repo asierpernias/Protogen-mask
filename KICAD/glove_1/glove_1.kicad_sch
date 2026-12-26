@@ -2763,6 +2763,10 @@
 		(uuid "29c30056-cdf1-4a9e-ad6d-737467f656ba")
 	)
 	(no_connect
+		(at 77.47 40.64)
+		(uuid "3ace0da0-f4da-4f80-8b32-79f5a1683d1b")
+	)
+	(no_connect
 		(at 77.47 73.66)
 		(uuid "3ae3c78c-f379-4714-a1f6-ae4a0d95315a")
 	)
@@ -2793,10 +2797,6 @@
 	(no_connect
 		(at 36.83 35.56)
 		(uuid "90807f8b-d31c-4eb4-8594-b3ba8d3925fa")
-	)
-	(no_connect
-		(at 36.83 43.18)
-		(uuid "a1a4a4f7-7b64-4384-9a29-ae6e5c5b84f4")
 	)
 	(no_connect
 		(at 36.83 73.66)
@@ -2842,13 +2842,13 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 50.8) (xy 87.63 50.8)
+			(xy 85.09 48.26) (xy 77.47 48.26)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "05bc01e4-a290-462d-adbc-633b5589127c")
+		(uuid "075d2f50-7e7f-4a9c-af4c-d5e162bc21c1")
 	)
 	(wire
 		(pts
@@ -2952,6 +2952,16 @@
 	)
 	(wire
 		(pts
+			(xy 85.09 50.8) (xy 87.63 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "49021278-3fe5-4b9b-8f6b-94167acce3f5")
+	)
+	(wire
+		(pts
 			(xy 96.52 96.52) (xy 96.52 92.71)
 		)
 		(stroke
@@ -2969,16 +2979,6 @@
 			(type default)
 		)
 		(uuid "4ad19c28-3694-49ef-b5e7-fdbb659dacca")
-	)
-	(wire
-		(pts
-			(xy 77.47 40.64) (xy 87.63 40.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4c01347a-38b3-4127-8b67-c09ea97835d4")
 	)
 	(wire
 		(pts
@@ -3212,6 +3212,16 @@
 	)
 	(wire
 		(pts
+			(xy 24.13 43.18) (xy 36.83 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c527094d-9b60-4b2b-bb93-7bfc7fd7c17b")
+	)
+	(wire
+		(pts
 			(xy 93.98 132.08) (xy 96.52 132.08)
 		)
 		(stroke
@@ -3320,16 +3330,6 @@
 		)
 		(uuid "f6df0b74-75b4-49b3-b201-784cf0e334bc")
 	)
-	(wire
-		(pts
-			(xy 99.06 48.26) (xy 77.47 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fdabbd38-57c9-4666-956b-9477fe89efa5")
-	)
 	(label "GND"
 		(at 81.28 33.02 0)
 		(effects
@@ -3350,16 +3350,6 @@
 		)
 		(uuid "0ef019f5-8400-4b4f-81a7-6342ed97f7dd")
 	)
-	(label "GND"
-		(at 99.06 48.26 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "15bb6b0f-b129-492f-bb2d-857723a913cf")
-	)
 	(label "VBAT_SW"
 		(at 118.11 115.57 180)
 		(effects
@@ -3379,6 +3369,16 @@
 			(justify left bottom)
 		)
 		(uuid "2697bed8-9172-497d-99f9-3d5faf7a21f0")
+	)
+	(label "3V3_LDO"
+		(at 99.06 68.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2e7ddb13-5dd7-4a5d-bb2a-52502645acb1")
 	)
 	(label "GND"
 		(at 143.51 128.27 90)
@@ -3429,6 +3429,16 @@
 			(justify left bottom)
 		)
 		(uuid "4cc0df9c-1dcc-41ea-8b2f-fb919a168395")
+	)
+	(label "GND"
+		(at 85.09 48.26 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4d3ffd97-8fca-473f-a65e-a2132fd98c27")
 	)
 	(label "VBAT_ADC"
 		(at 102.87 85.09 0)
@@ -3481,12 +3491,12 @@
 		(uuid "60c7cb07-63e6-4659-9291-59d854b04446")
 	)
 	(label "VBAT_ADC"
-		(at 87.63 40.64 0)
+		(at 24.13 43.18 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "626a9c6f-6477-4c91-a343-dcf4b8427c2f")
 	)
@@ -3509,6 +3519,16 @@
 			(justify right bottom)
 		)
 		(uuid "69b47d46-6580-4285-a2e7-aa62d04b982f")
+	)
+	(label "GND"
+		(at 91.44 68.58 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6da43d8a-002b-41d3-993f-bf08316c5e25")
 	)
 	(label "DEDO-4"
 		(at 24.13 58.42 180)
@@ -3832,7 +3852,7 @@
 	)
 	(symbol
 		(lib_id "Device:D_Schottky")
-		(at 100.33 132.08 0)
+		(at 100.33 132.08 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3842,7 +3862,7 @@
 		(dnp no)
 		(uuid "00075da4-622b-4e3f-ab4a-d885238e52e1")
 		(property "Reference" "D1"
-			(at 100.33 135.89 0)
+			(at 100.33 128.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3852,7 +3872,7 @@
 			)
 		)
 		(property "Value" "D_Schottky"
-			(at 100.0125 128.27 0)
+			(at 100.6475 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4339,7 +4359,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100"
+		(property "Value" "100nF"
 			(at 90.17 90.1699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6131,6 +6151,86 @@
 			(project "glove_1"
 				(path "/333eb94a-3e2f-4a90-984e-af1ee139f78a"
 					(reference "R7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 95.25 68.58 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f32e0857-ba87-4575-8006-1f2ac740c23a")
+		(property "Reference" "C5"
+			(at 95.25 60.96 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10uf"
+			(at 95.25 63.5 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 99.06 67.6148 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 95.25 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 95.25 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "7dd81e19-0fb6-4b4a-992b-7c3894d53dd9")
+		)
+		(pin "1"
+			(uuid "54f8a805-2e36-44b0-a882-b5954569244f")
+		)
+		(instances
+			(project "glove_1"
+				(path "/333eb94a-3e2f-4a90-984e-af1ee139f78a"
+					(reference "C5")
 					(unit 1)
 				)
 			)
