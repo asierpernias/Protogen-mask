@@ -70,7 +70,7 @@ Fingers 1-4 are one hand and 5-8 the other. Each one has its own connector (J1/J
 | Assembly | ~$75 |
 | Shipping | ~$22.5 |
 | Rest of parts (glove/battery/conductive pads) | I havent checked this parts yet |
-**| Total: | ~$110 |**
+| **Total:** | ~$110 |
 
 ### 2.5 Important files
 
@@ -82,6 +82,9 @@ Fingers 1-4 are one hand and 5-8 the other. Each one has its own connector (J1/J
  /Production/Gloves/production/  Production files for the PCB.
 ```
 ### 2.6 Screenshots
+PCB Renders
+<img width="713" height="537" alt="Captura de pantalla 2026-12-27 233019" src="https://github.com/user-attachments/assets/7a17c0fd-8022-43fb-b664-08323b141b86" />
+<img width="681" height="526" alt="Captura de pantalla 2026-12-27 233006" src="https://github.com/user-attachments/assets/dccd51bd-21e6-4a22-b4bf-3679967e0dd0" />
 
 ## 3. Mask
 
