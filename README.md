@@ -1,5 +1,5 @@
 # Protogen Mask with Glove-Controlled Eyes
-
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
 ## Table of contents
 1. [The idea](#1-the-idea)
 2. [Glove](#2-glove)
@@ -70,7 +70,7 @@ Fingers 1-4 are one hand and 5-8 the other. Each one has its own connector (J1/J
 | Assembly | ~$75 |
 | Shipping | ~$22.5 |
 | Rest of parts (glove/battery/conductive pads) | I havent checked this parts yet |
-**| Total: | ~$110 |**
+| **Total:** | ~$110 |
 
 ### 2.5 Important files
 
@@ -82,6 +82,10 @@ Fingers 1-4 are one hand and 5-8 the other. Each one has its own connector (J1/J
  /Production/Gloves/production/  Production files for the PCB.
 ```
 ### 2.6 Screenshots
+<img width="713" height="537" alt="Captura de pantalla 2026-12-27 233019" src="https://github.com/user-attachments/assets/7a17c0fd-8022-43fb-b664-08323b141b86" />
+<img width="681" height="526" alt="Captura de pantalla 2026-12-27 233006" src="https://github.com/user-attachments/assets/dccd51bd-21e6-4a22-b4bf-3679967e0dd0" />
+<img width="538" height="452" alt="image" src="https://github.com/user-attachments/assets/9b7d77a5-5883-4114-bea4-9d10296cff28" />
+<img width="590" height="626" alt="image" src="https://github.com/user-attachments/assets/381517e5-9b68-4aed-8a11-e74cee8c1862" />
 
 ## 3. Mask
 
