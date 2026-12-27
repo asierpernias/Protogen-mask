@@ -1,19 +1,33 @@
 {
   "board_mm": [
-    60.5,
-    50.0
+    61.6,
+    50.4
   ],
   "origin_mm": [
-    129.4,
-    84.0
+    128.3,
+    83.6
   ],
   "frame": "mm, origine coin haut-gauche du contour, Y vers le bas ; dessous vu de dessous",
+  "top": {
+    "image": "C:\\Users\\ague_\\Downloads\\cb6e03d6be0a4e2c6b0ae305a001cb88.jpg",
+    "cx": 18.030710172744726,
+    "cy": 15.526295585412665,
+    "w": 23.08882070836656,
+    "h": 23.08882070836656,
+    "rot": 0
+  },
   "bottom": {
     "image": "C:\\Users\\ague_\\Downloads\\Vint.png",
-    "cx": 48.17067726497443,
-    "cy": 26.049776121054133,
-    "w": 31.82348043297253,
-    "h": 52.49999999999999,
+    "cx": 47.56440677966101,
+    "cy": 26.37457627118644,
+    "w": 30.550541215653624,
+    "h": 50.400000000000006,
     "rot": 0
+  },
+  "silk": {
+    "top": {
+      "enabled": true,
+      "color": "#000000"
+    }
   }
 }

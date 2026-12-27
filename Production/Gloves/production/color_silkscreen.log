@@ -1,26 +1,32 @@
-2026-12-26 00:00:30,451 INFO step gerbers ok=True {}
-2026-12-26 00:00:31,165 INFO step compose_bottom ok=True {'image': 'C:\\Users\\ague_\\Downloads\\Vint.png', 'placement_mm': {'image': 'C:\\Users\\ague_\\Downloads\\Vint.png', 'cx': 48.17067726497443, 'cy': 26.049776121054133, 'w': 31.82348043297253, 'h': 52.49999999999999, 'rot': 0}, 'source_dpi': 581.1, 'silk': None, 'silk_shapes': 0, 'offset_mm': [0.0, 0.0], 'calibration': False, 'composite': 'C:\\Users\\ague_\\Desktop\\programacion\\Protogen\\KICAD\\glove_1\\production\\color_bottom_composite.png', 'pixels': [2858, 2362]}
-2026-12-26 00:00:31,179 INFO glove_1-B_Cu.gbl -> Gerber_BottomLayer.GBL
-2026-12-26 00:00:31,181 INFO glove_1-B_Mask.gbs -> Gerber_BottomSolderMaskLayer.GBS
-2026-12-26 00:00:31,183 INFO glove_1-B_Paste.gbp -> Gerber_BottomPasteMaskLayer.GBP
-2026-12-26 00:00:31,186 INFO glove_1-B_Silkscreen.gbo -> Gerber_BottomSilkscreenLayer.GBO
-2026-12-26 00:00:31,188 INFO glove_1-Edge_Cuts.gm1 -> Gerber_BoardOutlineLayer.GKO
-2026-12-26 00:00:31,198 INFO glove_1-F_Cu.gtl -> Gerber_TopLayer.GTL
-2026-12-26 00:00:31,205 INFO glove_1-F_Mask.gts -> Gerber_TopSolderMaskLayer.GTS
-2026-12-26 00:00:31,206 INFO glove_1-F_Paste.gtp -> Gerber_TopPasteMaskLayer.GTP
-2026-12-26 00:00:31,218 INFO glove_1-F_Silkscreen.gto -> Gerber_TopSilkscreenLayer.GTO
-2026-12-26 00:00:31,219 INFO glove_1-NPTH.drl -> Drill_NPTH_Through.DRL
-2026-12-26 00:00:31,220 INFO glove_1-PTH.drl -> Drill_PTH_Through.DRL
-2026-12-26 00:00:31,244 INFO fichiers non transmis : glove_1-B_Adhesive.gba, glove_1-B_Courtyard.gbr, glove_1-B_Fab.gbr, glove_1-F_Adhesive.gta, glove_1-F_Courtyard.gbr, glove_1-F_Fab.gbr, glove_1-Margin.gbr, glove_1-NPTH-drl_map.gbr, glove_1-PTH-drl_map.gbr, glove_1-User_1.gbr, glove_1-User_2.gbr, glove_1-User_3.gbr, glove_1-User_4.gbr, glove_1-User_Comments.gbr, glove_1-User_Drawings.gbr, glove_1-User_Eco1.gbr, glove_1-User_Eco2.gbr
-2026-12-26 00:00:31,244 INFO step jlc_convert ok=True {'easyeda_version': '3.2.148', 'eda_version': '2.4(2026-05-08)', 'dropped': ['glove_1-B_Adhesive.gba', 'glove_1-B_Courtyard.gbr', 'glove_1-B_Fab.gbr', 'glove_1-F_Adhesive.gta', 'glove_1-F_Courtyard.gbr', 'glove_1-F_Fab.gbr', 'glove_1-Margin.gbr', 'glove_1-NPTH-drl_map.gbr', 'glove_1-PTH-drl_map.gbr', 'glove_1-User_1.gbr', 'glove_1-User_2.gbr', 'glove_1-User_3.gbr', 'glove_1-User_4.gbr', 'glove_1-User_Comments.gbr', 'glove_1-User_Drawings.gbr', 'glove_1-User_Eco1.gbr', 'glove_1-User_Eco2.gbr']}
-2026-12-26 00:00:31,245 INFO step outline_bounds ok=True {'bounds_mm': [129.4, -134.0, 189.9, -84.0], 'size_mm': [60.5, 50.0]}
-2026-12-26 00:00:31,245 INFO step board_vs_gerber ok=True {'delta_mm': 0.025, 'board_bounds_mm': [129.375, -134.025, 189.925, -83.975]}
-2026-12-26 00:00:31,322 INFO step image_bottom ok=True {'path': 'C:\\Users\\ague_\\Desktop\\programacion\\Protogen\\KICAD\\glove_1\\production\\color_bottom_composite.png', 'format': 'png', 'pixels': [2858, 2362], 'dpi': 1199.9, 'bytes': 1331466}
-2026-12-26 00:00:31,330 INFO step mask_bottom ok=True {'openings': 50, 'mode': 'exact'}
-2026-12-26 00:00:31,334 INFO step svg_bottom ok=True {'bytes': 1794787, 'gerber_delta_mm': 0.0}
-2026-12-26 00:00:31,422 INFO step encrypt_bottom ok=True {'bytes': 1795315, 'backend': 'openssl'}
-2026-12-26 00:00:31,428 INFO step color_files ok=True {}
-2026-12-26 00:00:31,428 INFO fichiers couleur : Fabrication_ColorfulBottomSilkscreen.FCBS, Fabrication_ColorfulBoardOutlineLayer.FCBO, Fabrication_ColorfulBoardOutlineMark.FCBM
-2026-12-26 00:00:35,239 INFO step zip ok=True {'path': 'C:\\Users\\ague_\\Desktop\\programacion\\Protogen\\KICAD\\glove_1\\production\\glove_1.zip'}
-2026-12-26 00:00:35,256 INFO step precheck ok=True {'checks': [{'code': 'P_FILESET', 'ok': True, 'level': 'error', 'message': 'Couches Gerber présentes'}, {'code': 'P_HEADER', 'ok': True, 'level': 'error', 'message': 'En-tête EasyEDA sur chaque Gerber'}, {'code': 'P_VERSION', 'ok': True, 'level': 'error', 'message': 'Version EasyEDA >= 3.2.135'}, {'code': 'P_FINGERPRINT', 'ok': True, 'level': 'error', 'message': 'Empreinte EasyEDA valide sur chaque Gerber'}, {'code': 'P_COLOR_BOTTOM', 'ok': True, 'level': 'error', 'message': 'Fabrication_ColorfulBottomSilkscreen.FCBS présent (1795315 octets)'}, {'code': 'P_FCBO', 'ok': True, 'level': 'error', 'message': 'Fabrication_ColorfulBoardOutlineLayer.FCBO présent'}, {'code': 'P_FCBM', 'ok': True, 'level': 'error', 'message': 'Fabrication_ColorfulBoardOutlineMark.FCBM présent'}, {'code': 'P_ASPECT_BOTTOM', 'ok': True, 'level': 'error', 'message': 'Image bottom aux proportions du contour'}, {'code': 'P_ZIP_SIZE', 'ok': True, 'level': 'warning', 'message': 'ZIP de 1.8 Mo'}]}
-2026-12-26 00:00:36,967 INFO step preview ok=True {}
+2026-12-27 23:04:41,291 INFO step gerbers ok=True {}
+2026-12-27 23:04:41,291 WARNING W_CALIBRATION Mire de calage : les images sont remplacées par la mire sur les deux faces.
+2026-12-27 23:04:41,950 INFO step compose_top ok=True {'image': None, 'placement_mm': None, 'source_dpi': None, 'silk': {'enabled': True, 'color': '#000000'}, 'silk_shapes': 305, 'offset_mm': [0.0, 0.0], 'calibration': True, 'composite': 'C:\\Users\\ague_\\Desktop\\programacion\\Protogen\\KICAD\\glove_1\\production\\color_top_composite.png', 'pixels': [2910, 2381]}
+2026-12-27 23:04:42,153 INFO step compose_bottom ok=True {'image': None, 'placement_mm': None, 'source_dpi': None, 'silk': None, 'silk_shapes': 0, 'offset_mm': [0.0, 0.0], 'calibration': True, 'composite': 'C:\\Users\\ague_\\Desktop\\programacion\\Protogen\\KICAD\\glove_1\\production\\color_bottom_composite.png', 'pixels': [2910, 2381]}
+2026-12-27 23:04:42,170 INFO glove_1-B_Cu.gbl -> Gerber_BottomLayer.GBL
+2026-12-27 23:04:42,171 INFO glove_1-B_Mask.gbs -> Gerber_BottomSolderMaskLayer.GBS
+2026-12-27 23:04:42,173 INFO glove_1-B_Paste.gbp -> Gerber_BottomPasteMaskLayer.GBP
+2026-12-27 23:04:42,175 INFO glove_1-B_Silkscreen.gbo -> Gerber_BottomSilkscreenLayer.GBO
+2026-12-27 23:04:42,177 INFO glove_1-Edge_Cuts.gm1 -> Gerber_BoardOutlineLayer.GKO
+2026-12-27 23:04:42,189 INFO glove_1-F_Cu.gtl -> Gerber_TopLayer.GTL
+2026-12-27 23:04:42,196 INFO glove_1-F_Mask.gts -> Gerber_TopSolderMaskLayer.GTS
+2026-12-27 23:04:42,198 INFO glove_1-F_Paste.gtp -> Gerber_TopPasteMaskLayer.GTP
+2026-12-27 23:04:42,220 INFO glove_1-F_Silkscreen.gto -> Gerber_TopSilkscreenLayer.GTO
+2026-12-27 23:04:42,221 INFO glove_1-NPTH.drl -> Drill_NPTH_Through.DRL
+2026-12-27 23:04:42,223 INFO glove_1-PTH.drl -> Drill_PTH_Through.DRL
+2026-12-27 23:04:42,248 INFO fichiers non transmis : glove_1-B_Adhesive.gba, glove_1-B_Courtyard.gbr, glove_1-B_Fab.gbr, glove_1-F_Adhesive.gta, glove_1-F_Courtyard.gbr, glove_1-F_Fab.gbr, glove_1-Margin.gbr, glove_1-NPTH-drl_map.gbr, glove_1-PTH-drl_map.gbr, glove_1-User_1.gbr, glove_1-User_2.gbr, glove_1-User_3.gbr, glove_1-User_4.gbr, glove_1-User_Comments.gbr, glove_1-User_Drawings.gbr, glove_1-User_Eco1.gbr, glove_1-User_Eco2.gbr
+2026-12-27 23:04:42,248 INFO step jlc_convert ok=True {'easyeda_version': '3.2.148', 'eda_version': '2.4(2026-05-08)', 'dropped': ['glove_1-B_Adhesive.gba', 'glove_1-B_Courtyard.gbr', 'glove_1-B_Fab.gbr', 'glove_1-F_Adhesive.gta', 'glove_1-F_Courtyard.gbr', 'glove_1-F_Fab.gbr', 'glove_1-Margin.gbr', 'glove_1-NPTH-drl_map.gbr', 'glove_1-PTH-drl_map.gbr', 'glove_1-User_1.gbr', 'glove_1-User_2.gbr', 'glove_1-User_3.gbr', 'glove_1-User_4.gbr', 'glove_1-User_Comments.gbr', 'glove_1-User_Drawings.gbr', 'glove_1-User_Eco1.gbr', 'glove_1-User_Eco2.gbr']}
+2026-12-27 23:04:42,250 INFO step outline_bounds ok=True {'bounds_mm': [128.3, -134.0, 189.9, -83.6], 'size_mm': [61.6, 50.4]}
+2026-12-27 23:04:42,250 INFO step board_vs_gerber ok=True {'delta_mm': 0.025, 'board_bounds_mm': [128.275, -134.025, 189.925, -83.575]}
+2026-12-27 23:04:42,330 INFO step image_top ok=True {'path': 'C:\\Users\\ague_\\Desktop\\programacion\\Protogen\\KICAD\\glove_1\\production\\color_top_composite.png', 'format': 'png', 'pixels': [2910, 2381], 'dpi': 1199.9, 'bytes': 151489}
+2026-12-27 23:04:43,555 INFO step mask_top ok=True {'openings': 120, 'mode': 'exact'}
+2026-12-27 23:04:43,556 INFO step svg_top ok=True {'bytes': 426161, 'gerber_delta_mm': 0.0}
+2026-12-27 23:04:43,650 INFO step encrypt_top ok=True {'bytes': 426689, 'backend': 'openssl'}
+2026-12-27 23:04:43,679 INFO step image_bottom ok=True {'path': 'C:\\Users\\ague_\\Desktop\\programacion\\Protogen\\KICAD\\glove_1\\production\\color_bottom_composite.png', 'format': 'png', 'pixels': [2910, 2381], 'dpi': 1199.9, 'bytes': 96383}
+2026-12-27 23:04:43,693 INFO step mask_bottom ok=True {'openings': 53, 'mode': 'exact'}
+2026-12-27 23:04:43,694 INFO step svg_bottom ok=True {'bytes': 148633, 'gerber_delta_mm': 0.0}
+2026-12-27 23:04:43,700 INFO step encrypt_bottom ok=True {'bytes': 149161, 'backend': 'openssl'}
+2026-12-27 23:04:43,706 INFO step color_files ok=True {}
+2026-12-27 23:04:43,706 INFO fichiers couleur : Fabrication_ColorfulTopSilkscreen.FCTS, Fabrication_ColorfulBottomSilkscreen.FCBS, Fabrication_ColorfulBoardOutlineLayer.FCBO, Fabrication_ColorfulBoardOutlineMark.FCBM
+2026-12-27 23:04:45,723 INFO step zip ok=True {'path': 'C:\\Users\\ague_\\Desktop\\programacion\\Protogen\\KICAD\\glove_1\\production\\glove_1.zip'}
+2026-12-27 23:04:45,744 INFO step precheck ok=True {'checks': [{'code': 'P_FILESET', 'ok': True, 'level': 'error', 'message': 'Couches Gerber présentes'}, {'code': 'P_HEADER', 'ok': True, 'level': 'error', 'message': 'En-tête EasyEDA sur chaque Gerber'}, {'code': 'P_VERSION', 'ok': True, 'level': 'error', 'message': 'Version EasyEDA >= 3.2.135'}, {'code': 'P_FINGERPRINT', 'ok': True, 'level': 'error', 'message': 'Empreinte EasyEDA valide sur chaque Gerber'}, {'code': 'P_COLOR_TOP', 'ok': True, 'level': 'error', 'message': 'Fabrication_ColorfulTopSilkscreen.FCTS présent (426689 octets)'}, {'code': 'P_COLOR_BOTTOM', 'ok': True, 'level': 'error', 'message': 'Fabrication_ColorfulBottomSilkscreen.FCBS présent (149161 octets)'}, {'code': 'P_FCBO', 'ok': True, 'level': 'error', 'message': 'Fabrication_ColorfulBoardOutlineLayer.FCBO présent'}, {'code': 'P_FCBM', 'ok': True, 'level': 'error', 'message': 'Fabrication_ColorfulBoardOutlineMark.FCBM présent'}, {'code': 'P_ASPECT_TOP', 'ok': True, 'level': 'error', 'message': 'Image top aux proportions du contour'}, {'code': 'P_ASPECT_BOTTOM', 'ok': True, 'level': 'error', 'message': 'Image bottom aux proportions du contour'}, {'code': 'P_ZIP_SIZE', 'ok': True, 'level': 'warning', 'message': 'ZIP de 0.7 Mo'}]}
+2026-12-27 23:04:57,705 INFO step preview ok=True {}

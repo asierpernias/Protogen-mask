@@ -3022,6 +3022,16 @@
 	)
 	(wire
 		(pts
+			(xy 73.66 138.43) (xy 76.2 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "66990573-c0cf-4f43-ba87-6105b098a65d")
+	)
+	(wire
+		(pts
 			(xy 124.46 149.86) (xy 128.27 149.86)
 		)
 		(stroke
@@ -3620,6 +3630,16 @@
 		)
 		(uuid "91e367ea-445a-43dc-a73c-ed980c2a85c1")
 	)
+	(label "3V3_LDO"
+		(at 76.2 138.43 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9343f5ac-79ed-4c9b-b45a-9555da53ba14")
+	)
 	(label "3V3"
 		(at 93.98 132.08 180)
 		(effects
@@ -3659,6 +3679,16 @@
 			(justify left bottom)
 		)
 		(uuid "9f3bd8ec-ac36-45c5-ad60-2e15b0beff2f")
+	)
+	(label "GND"
+		(at 66.04 138.43 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a37120d2-7320-4134-a970-322385bcd96f")
 	)
 	(label "GND"
 		(at 96.52 96.52 270)
@@ -3882,7 +3912,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-882D"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 100.33 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -3962,7 +3992,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:Nidec_Copal_CAS-120A"
+		(property "Footprint" "Button_Switch_SMD:SW_SPDT_PCM12"
 			(at 102.87 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -4035,7 +4065,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7"
+		(property "Value" "4.7uF"
 			(at 147.32 133.858 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4849,7 +4879,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7"
+		(property "Value" "4.7uF"
 			(at 146.05 152.3999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4988,6 +5018,87 @@
 	)
 	(symbol
 		(lib_id "Device:C")
+		(at 69.85 138.43 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "73c66788-bc3b-4599-bba0-e653725c7924")
+		(property "Reference" "C6"
+			(at 69.85 143.764 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1uF"
+			(at 69.85 139.192 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 73.66 137.4648 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 69.85 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 69.85 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "d1762654-770f-4dd1-9aea-3d6c803bf316")
+		)
+		(pin "1"
+			(uuid "e897b742-abba-4c88-bd19-86f5bc7878e4")
+		)
+		(instances
+			(project "glove_1"
+				(path "/333eb94a-3e2f-4a90-984e-af1ee139f78a"
+					(reference "C6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
 		(at 123.19 109.22 0)
 		(unit 1)
 		(body_style 1)
@@ -5008,7 +5119,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1"
+		(property "Value" "1uF"
 			(at 122.428 109.22 0)
 			(show_name no)
 			(do_not_autoplace no)
