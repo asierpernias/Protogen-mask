@@ -1,5 +1,5 @@
 # Protogen Mask with Glove-Controlled Eyes
-
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
 ## Table of contents
 1. [The idea](#1-the-idea)
 2. [Glove](#2-glove)
