@@ -40,19 +40,23 @@
     {
       "name": "compose_top",
       "ok": true,
-      "image": null,
-      "placement_mm": null,
-      "source_dpi": null,
-      "silk": {
-        "enabled": true,
-        "color": "#000000"
+      "image": "C:\\Users\\ague_\\Downloads\\cb6e03d6be0a4e2c6b0ae305a001cb88.jpg",
+      "placement_mm": {
+        "image": "C:\\Users\\ague_\\Downloads\\cb6e03d6be0a4e2c6b0ae305a001cb88.jpg",
+        "cx": 18.143058841025596,
+        "cy": 15.619562044538693,
+        "w": 23.08882070836656,
+        "h": 23.08882070836656,
+        "rot": 0
       },
+      "source_dpi": 693.1,
+      "silk": null,
       "silk_shapes": 305,
       "offset_mm": [
         0.0,
         0.0
       ],
-      "calibration": true,
+      "calibration": false,
       "composite": "C:\\Users\\ague_\\Desktop\\programacion\\Protogen\\KICAD\\glove_1\\production\\color_top_composite.png",
       "pixels": [
         2910,
@@ -62,16 +66,23 @@
     {
       "name": "compose_bottom",
       "ok": true,
-      "image": null,
-      "placement_mm": null,
-      "source_dpi": null,
+      "image": "C:\\Users\\ague_\\Downloads\\Vint.png",
+      "placement_mm": {
+        "image": "C:\\Users\\ague_\\Downloads\\Vint.png",
+        "cx": 47.97764406779659,
+        "cy": 26.71920762711865,
+        "w": 30.550541215653624,
+        "h": 50.39999999999999,
+        "rot": 0
+      },
+      "source_dpi": 605.3,
       "silk": null,
       "silk_shapes": 0,
       "offset_mm": [
         0.0,
         0.0
       ],
-      "calibration": true,
+      "calibration": false,
       "composite": "C:\\Users\\ague_\\Desktop\\programacion\\Protogen\\KICAD\\glove_1\\production\\color_bottom_composite.png",
       "pixels": [
         2910,
@@ -151,7 +162,7 @@
         2381
       ],
       "dpi": 1199.9,
-      "bytes": 151489
+      "bytes": 321294
     },
     {
       "name": "mask_top",
@@ -162,13 +173,13 @@
     {
       "name": "svg_top",
       "ok": true,
-      "bytes": 426161,
+      "bytes": 652565,
       "gerber_delta_mm": 0.0
     },
     {
       "name": "encrypt_top",
       "ok": true,
-      "bytes": 426689,
+      "bytes": 653093,
       "backend": "openssl"
     },
     {
@@ -181,7 +192,7 @@
         2381
       ],
       "dpi": 1199.9,
-      "bytes": 96383
+      "bytes": 1298206
     },
     {
       "name": "mask_bottom",
@@ -192,13 +203,13 @@
     {
       "name": "svg_bottom",
       "ok": true,
-      "bytes": 148633,
+      "bytes": 1751065,
       "gerber_delta_mm": 0.0
     },
     {
       "name": "encrypt_bottom",
       "ok": true,
-      "bytes": 149161,
+      "bytes": 1751593,
       "backend": "openssl"
     },
     {
@@ -266,13 +277,13 @@
           "code": "P_COLOR_TOP",
           "ok": true,
           "level": "error",
-          "message": "Fabrication_ColorfulTopSilkscreen.FCTS présent (426689 octets)"
+          "message": "Fabrication_ColorfulTopSilkscreen.FCTS présent (653093 octets)"
         },
         {
           "code": "P_COLOR_BOTTOM",
           "ok": true,
           "level": "error",
-          "message": "Fabrication_ColorfulBottomSilkscreen.FCBS présent (149161 octets)"
+          "message": "Fabrication_ColorfulBottomSilkscreen.FCBS présent (1751593 octets)"
         },
         {
           "code": "P_FCBO",
@@ -302,7 +313,7 @@
           "code": "P_ZIP_SIZE",
           "ok": true,
           "level": "warning",
-          "message": "ZIP de 0.7 Mo"
+          "message": "ZIP de 2.4 Mo"
         }
       ]
     },
@@ -316,11 +327,6 @@
     }
   ],
   "errors": [],
-  "warnings": [
-    {
-      "code": "W_CALIBRATION",
-      "message": "Mire de calage : les images sont remplacées par la mire sur les deux faces."
-    }
-  ],
-  "duration_s": 17.104
+  "warnings": [],
+  "duration_s": 14.935
 }

@@ -10,24 +10,18 @@
   "frame": "mm, origine coin haut-gauche du contour, Y vers le bas ; dessous vu de dessous",
   "top": {
     "image": "C:\\Users\\ague_\\Downloads\\cb6e03d6be0a4e2c6b0ae305a001cb88.jpg",
-    "cx": 18.030710172744726,
-    "cy": 15.526295585412665,
+    "cx": 18.143058841025596,
+    "cy": 15.619562044538693,
     "w": 23.08882070836656,
     "h": 23.08882070836656,
     "rot": 0
   },
   "bottom": {
     "image": "C:\\Users\\ague_\\Downloads\\Vint.png",
-    "cx": 47.56440677966101,
-    "cy": 26.37457627118644,
+    "cx": 47.97764406779659,
+    "cy": 26.71920762711865,
     "w": 30.550541215653624,
-    "h": 50.400000000000006,
+    "h": 50.39999999999999,
     "rot": 0
-  },
-  "silk": {
-    "top": {
-      "enabled": true,
-      "color": "#000000"
-    }
   }
 }
