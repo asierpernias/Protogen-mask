@@ -12,12 +12,24 @@ The plan is to build a fully 3d printed protogen mask with two led matrix for th
 
 ## 2. Glove
 ### 2.1 Description
-A glove with conductive contacts on the fingerprints. When you touch any finger with your thumb the glove detects it and the length of the touch. Then it sends it by radio to another esp32.
+A glove with conductive contacts on the fingerprints. When you touch any finger with your thumb the glove detects it and the how long the touch was (short/long/double). Then it sends it by radio to another Esp32.
 
 ### 2.2 How it works
-- The thumbs has the GND and each finger a GPIO with `INPUT_PULLUP`. When they both touch the mcu reads `LOW`.
+- The thumbs are wired to the GND and each finger to a a GPIO with `INPUT_PULLUP`. When they both touch, the MCU reads `LOW`.
 - It sends a packet over ESP-NOW using broadcast.
 
+#### 2.2.1 Types of touches
+| Type | Value | Rule |
+| --- | --- | --- |
+| Short | 1 | Under 500ms, **sent 300ms later due to comprovations** |
+| Long | 2 | More than 500ms, it is sent on release |
+| Double | 3 | Two short touches between 300ms |
+
+#### The packet sent
+| Field | Value |
+| --- | --- |
+| `finger` | 1 to 8 |
+| `type` | 1 to 3 (values of the touch) |
 ### 2.3 Pins
 | Finger | GPIO |
 | --- | --- |
@@ -29,9 +41,36 @@ A glove with conductive contacts on the fingerprints. When you touch any finger 
 | 6 | 19 |
 | 7 | 21 |
 | 8 | 22 |
+
 **Both thumbs are directly conected to GND**
+Fingers 1-4 are one hand and 5-8 the other. Each one has its own connector (J1/J2)
 
 ### 2.4 BOM and fabrication costs
+**The prices were gotten from JLCPCB**
+
+| Ref | Value | Part (LCSC part number) |
+|---|---|---|
+| C1, C2 | 4.7 µF | C19666 |
+| C3, C6 | 1 µF | C15849 |
+| C4 | 100 nF | C14663 |
+| C5 | 10 µF | C19702 |
+| D1 | Schottky | C8598 (B5819W SL) |
+| D2 | White LED | C2290 |
+| R1-R8 | 220 Ω | C25091 |
+| R9 | 4.7 kΩ | C25900 |
+| R10 | 1 kΩ | C11702 |
+| R11, R12 | 100 kΩ | C25741 |
+| SW1 | Slide switch | C221841 (PCM12SMTR) |
+| U2 | MCP73831 | C424093 |
+| U3 | AP2112K-3.3 | C23380830 |
+
+| Item | Cost |
+| --- | --- |
+| Pcb | $6.96 |
+| Assembly | ~$75 |
+| Shipping | ~$22.5 |
+| Rest of parts (glove/battery/conductive pads) | I havent checked this parts yet |
+**| Total: | ~$110 |**
 
 ### 2.5 Important files
 
