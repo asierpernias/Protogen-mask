@@ -74,7 +74,24 @@ Fingers 1-4 are one hand and 5-8 the other. Each one has its own connector (J1/J
 
 ### 2.5 Important files
 
+```
+ /KICAD/glove_1/                 Kicad project (schematic and PCB files).
+ /code/gloves/Receptor.ino       Firmware to be used AS AN EXAMPLE for the receptor.
+ /code/gloves/Emissor.ino        Firmware for the gloves PCB.
+ /CAD/Pcb_glove_case/            3d printable case for the PCB.
+ /Production/Gloves/production/  Production files for the PCB.
+```
 ### 2.6 Screenshots
 
-## 3. License
+## 3. Mask
+
+## 4. To do
+- [x] Glove schematic and PCB.
+- [x] Emissor / Receptor firmware.
+- [Ongoing] 3d printed pcb enclosure and decorative claws. (needs to be adapted due to the fact that the pcb measures changed)
+- [] Eye matrices and designing its expressions.
+- [] Mask electronics.
+- [] 3d printed mask.
+
+## 5. License
 This project is under the MITNC + License. Read [LICENSE.md](LICENSE.md) for more information.
