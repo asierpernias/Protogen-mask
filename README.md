@@ -93,9 +93,9 @@ Fingers 1-4 are one hand and 5-8 the other. Each one has its own connector (J1/J
 - [x] Glove schematic and PCB.
 - [x] Emissor / Receptor firmware.
 - [Ongoing] 3d printed pcb enclosure and decorative claws. (needs to be adapted due to the fact that the pcb measures changed)
-- [] Eye matrices and designing its expressions.
-- [] Mask electronics.
-- [] 3d printed mask.
+- [] Eye matrixs and designing its expressions with my own art.
+- [] Mask electronics and its pcb.
+- [] 3d printed protogen mask.
 
 ## 5. License
 This project is under the MITNC + License. Read [LICENSE.md](LICENSE.md) for more information.
